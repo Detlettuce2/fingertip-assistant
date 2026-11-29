@@ -1,0 +1,646 @@
+{
+  "realm": 5,
+  "captured_at_china": "2026-11-29 14:06",
+  "rounds": [
+    {
+      "key": "round32",
+      "label": "32强赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 3233,
+              "name": "无冠超苏猴",
+              "avatar_id": "300530",
+              "frame_id": "400000",
+              "result": "loss"
+            },
+            {
+              "server_id": 3215,
+              "name": "热忱喵",
+              "avatar_id": "300880",
+              "frame_id": "400710",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "ce5eefedc4692939"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3309,
+              "name": "不知道玩什么",
+              "avatar_id": "11504011",
+              "frame_id": "400730",
+              "result": "loss"
+            },
+            {
+              "server_id": 3084,
+              "name": "天下老贼",
+              "avatar_id": "11501011",
+              "frame_id": "400500",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "5808141dfeecbe8e"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3095,
+              "name": "正义奶龙刺客",
+              "avatar_id": "300880",
+              "frame_id": "409000",
+              "result": "loss"
+            },
+            {
+              "server_id": 3116,
+              "name": "疯boy",
+              "avatar_id": "50515011",
+              "frame_id": "409000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "4105b8aab6d1c4dc"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3188,
+              "name": "福生玄黄天尊",
+              "avatar_id": "50515011",
+              "frame_id": "400620",
+              "result": "win"
+            },
+            {
+              "server_id": 3084,
+              "name": "88xx",
+              "avatar_id": "300770",
+              "frame_id": "400740",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "0124900fc30dfcb3"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3267,
+              "name": "渊虹",
+              "avatar_id": "300550",
+              "frame_id": "400260",
+              "result": "win"
+            },
+            {
+              "server_id": 3095,
+              "name": "邪恶奶龙刺客",
+              "avatar_id": "300830",
+              "frame_id": "400000",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "83f516fcfbab3b04"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3087,
+              "name": "魔影风暴骑士",
+              "avatar_id": "300880",
+              "frame_id": "400260",
+              "result": "win"
+            },
+            {
+              "server_id": 3171,
+              "name": "幼儿园恶霸",
+              "avatar_id": "300900",
+              "frame_id": "400000",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "687b53e26a83e89b"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3128,
+              "name": "战栗的龙卷",
+              "avatar_id": "50503011",
+              "frame_id": "400500",
+              "result": "win"
+            },
+            {
+              "server_id": 3299,
+              "name": "银月使者",
+              "avatar_id": "300030",
+              "frame_id": "400180",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "ecafdc76e48af9ee"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3103,
+              "name": "玄雷元素使",
+              "avatar_id": "300010",
+              "frame_id": "400500",
+              "result": "loss"
+            },
+            {
+              "server_id": 3232,
+              "name": "八级大狂风",
+              "avatar_id": "300720",
+              "frame_id": "409000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "a6de1cae92ed9024"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3082,
+              "name": "炁体源流",
+              "avatar_id": "300290",
+              "frame_id": "400740",
+              "result": "win"
+            },
+            {
+              "server_id": 3181,
+              "name": "吃白食的小孩",
+              "avatar_id": "300790",
+              "frame_id": "400000",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "b1ea5020e016419f"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3276,
+              "name": "剑心使者",
+              "avatar_id": "300770",
+              "frame_id": "400710",
+              "result": "loss"
+            },
+            {
+              "server_id": 3267,
+              "name": "白小纯",
+              "avatar_id": "300800",
+              "frame_id": "400000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "711a617ed3b6ce8d"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3289,
+              "name": "寒雨潇潇",
+              "avatar_id": "50514011",
+              "frame_id": "400710",
+              "result": "loss"
+            },
+            {
+              "server_id": 3158,
+              "name": "T先生",
+              "avatar_id": "41504011",
+              "frame_id": "400260",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "c4fd26e3be389777"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3261,
+              "name": "丧彪",
+              "avatar_id": "300650",
+              "frame_id": "400100",
+              "result": "loss"
+            },
+            {
+              "server_id": 3188,
+              "name": "妙一飞玄真君",
+              "avatar_id": "50510011",
+              "frame_id": "400250",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "35d465f1ca88614e"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3255,
+              "name": "无敌的我",
+              "avatar_id": "300550",
+              "frame_id": "400240",
+              "result": "loss"
+            },
+            {
+              "server_id": 3262,
+              "name": "霜语元素猎人7",
+              "avatar_id": "300720",
+              "frame_id": "400330",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "2981e8c6d15b567d"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3172,
+              "name": "古或今",
+              "avatar_id": "50514011",
+              "frame_id": "400740",
+              "result": "win"
+            },
+            {
+              "server_id": 3255,
+              "name": "念之守护者",
+              "avatar_id": "300050",
+              "frame_id": "400710",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "455bfad1a0ff1c5a"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3095,
+              "name": "一点奶龙刺客",
+              "avatar_id": "300190",
+              "frame_id": "400730",
+              "result": "loss"
+            },
+            {
+              "server_id": 3232,
+              "name": "大爱狼尊",
+              "avatar_id": "300690",
+              "frame_id": "400000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "b2705c720f3c6afd"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3102,
+              "name": "宵星之骑士",
+              "avatar_id": "300660",
+              "frame_id": "400260",
+              "result": "loss"
+            },
+            {
+              "server_id": 3118,
+              "name": "火焰骑士",
+              "avatar_id": "300550",
+              "frame_id": "400250",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "fda54d3fa361f900"
+        }
+      ]
+    },
+    {
+      "key": "round16",
+      "label": "16强赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 3215,
+              "name": "热忱喵",
+              "avatar_id": "300880",
+              "frame_id": "400710",
+              "result": "win"
+            },
+            {
+              "server_id": 3084,
+              "name": "天下老贼",
+              "avatar_id": "11501011",
+              "frame_id": "400500",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "2e30278fbdc0cca6"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3116,
+              "name": "疯boy",
+              "avatar_id": "50515011",
+              "frame_id": "409000",
+              "result": "win"
+            },
+            {
+              "server_id": 3188,
+              "name": "福生玄黄天尊",
+              "avatar_id": "50515011",
+              "frame_id": "400620",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "60bc7fcd5233d4cd"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3267,
+              "name": "渊虹",
+              "avatar_id": "300550",
+              "frame_id": "400260",
+              "result": "loss"
+            },
+            {
+              "server_id": 3087,
+              "name": "魔影风暴骑士",
+              "avatar_id": "300880",
+              "frame_id": "400260",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "f830cac10c0d3938"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3128,
+              "name": "战栗的龙卷",
+              "avatar_id": "50503011",
+              "frame_id": "400500",
+              "result": "win"
+            },
+            {
+              "server_id": 3232,
+              "name": "八级大狂风",
+              "avatar_id": "300720",
+              "frame_id": "409000",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "eb2f00026218a1e3"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3082,
+              "name": "炁体源流",
+              "avatar_id": "300290",
+              "frame_id": "400740",
+              "result": "win"
+            },
+            {
+              "server_id": 3267,
+              "name": "白小纯",
+              "avatar_id": "300800",
+              "frame_id": "400000",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "2fca35950ef36961"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3158,
+              "name": "T先生",
+              "avatar_id": "41504011",
+              "frame_id": "400260",
+              "result": "win"
+            },
+            {
+              "server_id": 3188,
+              "name": "妙一飞玄真君",
+              "avatar_id": "50510011",
+              "frame_id": "400250",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "87885dbc6ca073af"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3262,
+              "name": "霜语元素猎人7",
+              "avatar_id": "300720",
+              "frame_id": "400330",
+              "result": "loss"
+            },
+            {
+              "server_id": 3172,
+              "name": "古或今",
+              "avatar_id": "50514011",
+              "frame_id": "400740",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "633d256f53463a22"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3232,
+              "name": "大爱狼尊",
+              "avatar_id": "300690",
+              "frame_id": "400000",
+              "result": "loss"
+            },
+            {
+              "server_id": 3118,
+              "name": "火焰骑士",
+              "avatar_id": "300550",
+              "frame_id": "400250",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "1494569d34542be5"
+        }
+      ]
+    },
+    {
+      "key": "quarterfinal",
+      "label": "8强赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 3215,
+              "name": "热忱喵",
+              "avatar_id": "300880",
+              "frame_id": "400710",
+              "result": "win"
+            },
+            {
+              "server_id": 3116,
+              "name": "疯boy",
+              "avatar_id": "50515011",
+              "frame_id": "409000",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "f77e5e92d87e1a14"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3087,
+              "name": "魔影风暴骑士",
+              "avatar_id": "300880",
+              "frame_id": "400260",
+              "result": "loss"
+            },
+            {
+              "server_id": 3128,
+              "name": "战栗的龙卷",
+              "avatar_id": "50503011",
+              "frame_id": "400500",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "5c18e7009c055fdd"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3082,
+              "name": "炁体源流",
+              "avatar_id": "300290",
+              "frame_id": "400740",
+              "result": "loss"
+            },
+            {
+              "server_id": 3158,
+              "name": "T先生",
+              "avatar_id": "41504011",
+              "frame_id": "400260",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "81b7609d2628ed31"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3172,
+              "name": "古或今",
+              "avatar_id": "50514011",
+              "frame_id": "400740",
+              "result": "win"
+            },
+            {
+              "server_id": 3118,
+              "name": "火焰骑士",
+              "avatar_id": "300550",
+              "frame_id": "400250",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "0e72ad4a6fe67b35"
+        }
+      ]
+    },
+    {
+      "key": "semifinal",
+      "label": "半决赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 3215,
+              "name": "热忱喵",
+              "avatar_id": "300880",
+              "frame_id": "400710",
+              "result": "loss"
+            },
+            {
+              "server_id": 3128,
+              "name": "战栗的龙卷",
+              "avatar_id": "50503011",
+              "frame_id": "400500",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "702ce1d5ec3c5154"
+        },
+        {
+          "players": [
+            {
+              "server_id": 3158,
+              "name": "T先生",
+              "avatar_id": "41504011",
+              "frame_id": "400260",
+              "result": "win"
+            },
+            {
+              "server_id": 3172,
+              "name": "古或今",
+              "avatar_id": "50514011",
+              "frame_id": "400740",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "8af6502db4fd980e"
+        }
+      ]
+    },
+    {
+      "key": "final",
+      "label": "冠军赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 3128,
+              "name": "战栗的龙卷",
+              "avatar_id": "50503011",
+              "frame_id": "400500",
+              "result": "win"
+            },
+            {
+              "server_id": 3158,
+              "name": "T先生",
+              "avatar_id": "41504011",
+              "frame_id": "400260",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "0d2e15512afa0d81"
+        }
+      ]
+    }
+  ],
+  "bronze_match": {
+    "players": [
+      {
+        "server_id": 3215,
+        "name": "热忱喵",
+        "avatar_id": "300880",
+        "frame_id": "400710",
+        "result": "win"
+      },
+      {
+        "server_id": 3172,
+        "name": "古或今",
+        "avatar_id": "50514011",
+        "frame_id": "400740",
+        "result": "loss"
+      }
+    ],
+    "lineup_id": "3f0a45bef635a8fc"
+  },
+  "channel": "xkbeta",
+  "season": "S17"
+}

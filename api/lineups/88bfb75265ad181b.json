@@ -1,0 +1,387 @@
+{
+  "round_end": 2,
+  "round_max": 20,
+  "captured_at_china": "2026-11-29 14:11",
+  "sides": [
+    {
+      "server_id": 834,
+      "name": "咕咕嘎嘎",
+      "on_field": [
+        {
+          "name": "伊格拉",
+          "level": 615,
+          "star": 23,
+          "stand": 1,
+          "asset_token": "hricon_115030110",
+          "quality": 8,
+          "star_mark_sprite": "sp5",
+          "star_mark_tier": 15,
+          "realm": 7,
+          "strength": 5
+        },
+        {
+          "name": "维纳斯",
+          "level": 611,
+          "star": 23,
+          "stand": 2,
+          "asset_token": "hricon_115010110",
+          "quality": 8,
+          "star_mark_sprite": "sp5",
+          "star_mark_tier": 15,
+          "realm": 7,
+          "strength": 5
+        },
+        {
+          "name": "灭烬·黑龙",
+          "level": 600,
+          "star": 21,
+          "stand": 3,
+          "asset_token": "",
+          "quality": 8,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "丰饶·芙蕾雅",
+          "level": 630,
+          "star": 23,
+          "stand": 4,
+          "asset_token": "hricon_115050110",
+          "quality": 8,
+          "star_mark_sprite": "sp5",
+          "star_mark_tier": 15,
+          "realm": 7,
+          "strength": 5
+        },
+        {
+          "name": "白泽",
+          "level": 600,
+          "star": 21,
+          "stand": 5,
+          "asset_token": "hricon_505010110",
+          "quality": 8,
+          "star_mark_sprite": "wh1",
+          "star_mark_tier": 0,
+          "realm": 5,
+          "strength": 5
+        },
+        {
+          "name": "至尊·青龙",
+          "level": 974,
+          "star": 31,
+          "stand": 6,
+          "asset_token": "hricon_115040110",
+          "quality": 8,
+          "star_mark_sprite": "sp5",
+          "star_mark_tier": 15,
+          "realm": 7,
+          "strength": 5
+        }
+      ],
+      "assists": [
+        {
+          "name": "荷鲁斯",
+          "level": 605,
+          "star": 22,
+          "stand": 7,
+          "asset_token": "hricon_505080110",
+          "quality": 8,
+          "star_mark_sprite": "wh4",
+          "star_mark_tier": 12,
+          "realm": 5,
+          "strength": 5
+        },
+        {
+          "name": "宁芙",
+          "level": 600,
+          "star": 20,
+          "stand": 8,
+          "asset_token": "hricon_115020110",
+          "quality": 8,
+          "star_mark_sprite": "sp2",
+          "star_mark_tier": 6,
+          "realm": 7,
+          "strength": 5
+        }
+      ],
+      "pets": [
+        {
+          "name": "梦魇",
+          "level": 8,
+          "star": 7,
+          "stand": 1,
+          "asset_token": "icon_110110307",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "九尾狐",
+          "level": 11,
+          "star": 15,
+          "stand": 2,
+          "asset_token": "icon_110110303",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "暴怒鲨",
+          "level": 15,
+          "star": 15,
+          "stand": 3,
+          "asset_token": "icon_110110309",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "瞌睡熊",
+          "level": 11,
+          "star": 15,
+          "stand": 4,
+          "asset_token": "icon_110110304",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "急救鼠",
+          "level": 5,
+          "star": 2,
+          "stand": 5,
+          "asset_token": "icon_110110308",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "水仙女王",
+          "level": 15,
+          "star": 15,
+          "stand": 6,
+          "asset_token": "icon_110110301",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "暗阎狮",
+          "level": 15,
+          "star": 15,
+          "stand": 7,
+          "asset_token": "icon_110110302",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "霜麒麟",
+          "level": 6,
+          "star": 6,
+          "stand": 8,
+          "asset_token": "icon_110110305",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        }
+      ]
+    },
+    {
+      "server_id": 852,
+      "name": "弥小绒",
+      "on_field": [
+        {
+          "name": "霜星·雪女",
+          "level": 590,
+          "star": 21,
+          "stand": 1,
+          "asset_token": "hricon_215040110",
+          "quality": 8,
+          "star_mark_sprite": "sp3",
+          "star_mark_tier": 9,
+          "realm": 8,
+          "strength": 5
+        },
+        {
+          "name": "维纳斯",
+          "level": 600,
+          "star": 21,
+          "stand": 2,
+          "asset_token": "hricon_115010110",
+          "quality": 8,
+          "star_mark_sprite": "sp5",
+          "star_mark_tier": 15,
+          "realm": 7,
+          "strength": 5
+        },
+        {
+          "name": "灭烬·黑龙",
+          "level": 600,
+          "star": 24,
+          "stand": 3,
+          "asset_token": "",
+          "quality": 8,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "至尊·青龙",
+          "level": 600,
+          "star": 29,
+          "stand": 4,
+          "asset_token": "hricon_115040110",
+          "quality": 8,
+          "star_mark_sprite": "sp5",
+          "star_mark_tier": 15,
+          "realm": 7,
+          "strength": 5
+        },
+        {
+          "name": "伊格拉",
+          "level": 600,
+          "star": 21,
+          "stand": 5,
+          "asset_token": "hricon_115030110",
+          "quality": 8,
+          "star_mark_sprite": "sp3",
+          "star_mark_tier": 9,
+          "realm": 7,
+          "strength": 5
+        },
+        {
+          "name": "丰饶·芙蕾雅",
+          "level": 550,
+          "star": 20,
+          "stand": 6,
+          "asset_token": "hricon_115050110",
+          "quality": 8,
+          "star_mark_sprite": "sp4",
+          "star_mark_tier": 10,
+          "realm": 7,
+          "strength": 5
+        }
+      ],
+      "assists": [
+        {
+          "name": "羲和",
+          "level": 550,
+          "star": 20,
+          "stand": 7,
+          "asset_token": "hricon_304030110",
+          "quality": 8,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": 3,
+          "strength": 5
+        },
+        {
+          "name": "利维坦",
+          "level": 550,
+          "star": 18,
+          "stand": 8,
+          "asset_token": "hricon_204020110",
+          "quality": 8,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": 2,
+          "strength": 5
+        }
+      ],
+      "pets": [
+        {
+          "name": "九尾狐",
+          "level": 10,
+          "star": 12,
+          "stand": 1,
+          "asset_token": "icon_110110303",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "水仙女王",
+          "level": 7,
+          "star": 6,
+          "stand": 2,
+          "asset_token": "icon_110110301",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "瞌睡熊",
+          "level": 8,
+          "star": 9,
+          "stand": 3,
+          "asset_token": "icon_110110304",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "急救鼠",
+          "level": 7,
+          "star": 7,
+          "stand": 4,
+          "asset_token": "icon_110110308",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "暴怒鲨",
+          "level": 10,
+          "star": 6,
+          "stand": 5,
+          "asset_token": "icon_110110309",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        },
+        {
+          "name": "暗阎狮",
+          "level": 7,
+          "star": 7,
+          "stand": 6,
+          "asset_token": "icon_110110302",
+          "quality": 6,
+          "star_mark_sprite": "",
+          "star_mark_tier": 0,
+          "realm": null,
+          "strength": null
+        }
+      ]
+    }
+  ]
+}

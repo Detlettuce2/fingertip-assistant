@@ -1,0 +1,646 @@
+{
+  "realm": 1,
+  "captured_at_china": "2026-11-29 14:09",
+  "rounds": [
+    {
+      "key": "round32",
+      "label": "32强赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 113,
+              "name": "浮云盏",
+              "avatar_id": "300530",
+              "frame_id": "400250",
+              "result": "win"
+            },
+            {
+              "server_id": 235,
+              "name": "gode",
+              "avatar_id": "50501011",
+              "frame_id": "400616",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "24ac1f5481c77128"
+        },
+        {
+          "players": [
+            {
+              "server_id": 88,
+              "name": "一言",
+              "avatar_id": "300580",
+              "frame_id": "409000",
+              "result": "win"
+            },
+            {
+              "server_id": 33,
+              "name": "野火巫师学徒",
+              "avatar_id": "300580",
+              "frame_id": "400730",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "74772853c781089c"
+        },
+        {
+          "players": [
+            {
+              "server_id": 247,
+              "name": "Toki",
+              "avatar_id": "300560",
+              "frame_id": "400000",
+              "result": "win"
+            },
+            {
+              "server_id": 318,
+              "name": "碧波星辰",
+              "avatar_id": "300640",
+              "frame_id": "400740",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "4c2e144111e44ada"
+        },
+        {
+          "players": [
+            {
+              "server_id": 113,
+              "name": "不听话丶",
+              "avatar_id": "50510011",
+              "frame_id": "400000",
+              "result": "win"
+            },
+            {
+              "server_id": 514,
+              "name": "躺平的Voo",
+              "avatar_id": "50510011",
+              "frame_id": "400260",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "033d603c88026a3a"
+        },
+        {
+          "players": [
+            {
+              "server_id": 365,
+              "name": "十七",
+              "avatar_id": "41504011",
+              "frame_id": "400710",
+              "result": "loss"
+            },
+            {
+              "server_id": 150,
+              "name": "秘之守护者",
+              "avatar_id": "300010",
+              "frame_id": "409000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "10c18539b1291c91"
+        },
+        {
+          "players": [
+            {
+              "server_id": 448,
+              "name": "甄姬爸红温了",
+              "avatar_id": "300560",
+              "frame_id": "400230",
+              "result": "loss"
+            },
+            {
+              "server_id": 494,
+              "name": "Oo翳风oO",
+              "avatar_id": "300750",
+              "frame_id": "400400",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "aea1996880fd8411"
+        },
+        {
+          "players": [
+            {
+              "server_id": 452,
+              "name": "牧羲丶钟离",
+              "avatar_id": "11504011",
+              "frame_id": "409000",
+              "result": "win"
+            },
+            {
+              "server_id": 3,
+              "name": "芣苢",
+              "avatar_id": "300010",
+              "frame_id": "400200",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "e43613b0828a3f1d"
+        },
+        {
+          "players": [
+            {
+              "server_id": 405,
+              "name": "逍遥客",
+              "avatar_id": "50514011",
+              "frame_id": "409000",
+              "result": "loss"
+            },
+            {
+              "server_id": 457,
+              "name": "不玩了退钱",
+              "avatar_id": "300100",
+              "frame_id": "400050",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "c792453fc422fd4a"
+        },
+        {
+          "players": [
+            {
+              "server_id": 485,
+              "name": "CC字母君",
+              "avatar_id": "11501011",
+              "frame_id": "400310",
+              "result": "loss"
+            },
+            {
+              "server_id": 200,
+              "name": "玄铁守护者",
+              "avatar_id": "300550",
+              "frame_id": "400000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "190d75bd2f39ff55"
+        },
+        {
+          "players": [
+            {
+              "server_id": 490,
+              "name": "团子",
+              "avatar_id": "300880",
+              "frame_id": "400040",
+              "result": "loss"
+            },
+            {
+              "server_id": 453,
+              "name": "睡个好觉",
+              "avatar_id": "300820",
+              "frame_id": "400260",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "9050e725c34a8f42"
+        },
+        {
+          "players": [
+            {
+              "server_id": 118,
+              "name": "青梨",
+              "avatar_id": "11504011",
+              "frame_id": "400740",
+              "result": "loss"
+            },
+            {
+              "server_id": 150,
+              "name": "小幽",
+              "avatar_id": "50514011",
+              "frame_id": "400000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "3534ed7a449a8f9b"
+        },
+        {
+          "players": [
+            {
+              "server_id": 318,
+              "name": "清火",
+              "avatar_id": "300820",
+              "frame_id": "400730",
+              "result": "win"
+            },
+            {
+              "server_id": 29,
+              "name": "还是好困",
+              "avatar_id": "300450",
+              "frame_id": "400270",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "93bb34952ff7f557"
+        },
+        {
+          "players": [
+            {
+              "server_id": 456,
+              "name": "环己三烯",
+              "avatar_id": "300730",
+              "frame_id": "400626",
+              "result": "loss"
+            },
+            {
+              "server_id": 379,
+              "name": "醉里游今夜",
+              "avatar_id": "300580",
+              "frame_id": "409000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "73490512b2718084"
+        },
+        {
+          "players": [
+            {
+              "server_id": 328,
+              "name": "怀孕吧青龙",
+              "avatar_id": "300910",
+              "frame_id": "400000",
+              "result": "loss"
+            },
+            {
+              "server_id": 396,
+              "name": "瓦尔帕莱索",
+              "avatar_id": "11504011",
+              "frame_id": "400740",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "e800b740b95477c8"
+        },
+        {
+          "players": [
+            {
+              "server_id": 134,
+              "name": "兜兜里有糖",
+              "avatar_id": "11504011",
+              "frame_id": "400740",
+              "result": "win"
+            },
+            {
+              "server_id": 120,
+              "name": "翠林猎人",
+              "avatar_id": "300050",
+              "frame_id": "409000",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "a7cab4c9ce964d62"
+        },
+        {
+          "players": [
+            {
+              "server_id": 256,
+              "name": "顷刻炼化",
+              "avatar_id": "300700",
+              "frame_id": "400616",
+              "result": "loss"
+            },
+            {
+              "server_id": 154,
+              "name": "小图",
+              "avatar_id": "300030",
+              "frame_id": "400618",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "d713d785ad1fdbec"
+        }
+      ]
+    },
+    {
+      "key": "round16",
+      "label": "16强赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 113,
+              "name": "浮云盏",
+              "avatar_id": "300530",
+              "frame_id": "400250",
+              "result": "loss"
+            },
+            {
+              "server_id": 88,
+              "name": "一言",
+              "avatar_id": "300580",
+              "frame_id": "409000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "fa2a263645b2a314"
+        },
+        {
+          "players": [
+            {
+              "server_id": 247,
+              "name": "Toki",
+              "avatar_id": "300560",
+              "frame_id": "400000",
+              "result": "loss"
+            },
+            {
+              "server_id": 113,
+              "name": "不听话丶",
+              "avatar_id": "50510011",
+              "frame_id": "400000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "c56fa3a62799a101"
+        },
+        {
+          "players": [
+            {
+              "server_id": 150,
+              "name": "秘之守护者",
+              "avatar_id": "300010",
+              "frame_id": "409000",
+              "result": "loss"
+            },
+            {
+              "server_id": 494,
+              "name": "Oo翳风oO",
+              "avatar_id": "300750",
+              "frame_id": "400400",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "bad0f6bb975c296a"
+        },
+        {
+          "players": [
+            {
+              "server_id": 452,
+              "name": "牧羲丶钟离",
+              "avatar_id": "11504011",
+              "frame_id": "409000",
+              "result": "loss"
+            },
+            {
+              "server_id": 457,
+              "name": "不玩了退钱",
+              "avatar_id": "300100",
+              "frame_id": "400050",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "53d5892ffaf8f6c2"
+        },
+        {
+          "players": [
+            {
+              "server_id": 200,
+              "name": "玄铁守护者",
+              "avatar_id": "300550",
+              "frame_id": "400000",
+              "result": "win"
+            },
+            {
+              "server_id": 453,
+              "name": "睡个好觉",
+              "avatar_id": "300820",
+              "frame_id": "400260",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "da6ae7e944175a54"
+        },
+        {
+          "players": [
+            {
+              "server_id": 150,
+              "name": "小幽",
+              "avatar_id": "50514011",
+              "frame_id": "400000",
+              "result": "win"
+            },
+            {
+              "server_id": 318,
+              "name": "清火",
+              "avatar_id": "300820",
+              "frame_id": "400730",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "a85c0877123af2e3"
+        },
+        {
+          "players": [
+            {
+              "server_id": 379,
+              "name": "醉里游今夜",
+              "avatar_id": "300580",
+              "frame_id": "409000",
+              "result": "loss"
+            },
+            {
+              "server_id": 396,
+              "name": "瓦尔帕莱索",
+              "avatar_id": "11504011",
+              "frame_id": "400740",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "aa6751733b62d07b"
+        },
+        {
+          "players": [
+            {
+              "server_id": 134,
+              "name": "兜兜里有糖",
+              "avatar_id": "11504011",
+              "frame_id": "400740",
+              "result": "win"
+            },
+            {
+              "server_id": 154,
+              "name": "小图",
+              "avatar_id": "300030",
+              "frame_id": "400618",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "4f7fc4e9baaf5cc5"
+        }
+      ]
+    },
+    {
+      "key": "quarterfinal",
+      "label": "8强赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 88,
+              "name": "一言",
+              "avatar_id": "300580",
+              "frame_id": "409000",
+              "result": "loss"
+            },
+            {
+              "server_id": 113,
+              "name": "不听话丶",
+              "avatar_id": "50510011",
+              "frame_id": "400000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "35b4e16edc022a47"
+        },
+        {
+          "players": [
+            {
+              "server_id": 494,
+              "name": "Oo翳风oO",
+              "avatar_id": "300750",
+              "frame_id": "400400",
+              "result": "win"
+            },
+            {
+              "server_id": 457,
+              "name": "不玩了退钱",
+              "avatar_id": "300100",
+              "frame_id": "400050",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "fb4dac5bd5744231"
+        },
+        {
+          "players": [
+            {
+              "server_id": 200,
+              "name": "玄铁守护者",
+              "avatar_id": "300550",
+              "frame_id": "400000",
+              "result": "loss"
+            },
+            {
+              "server_id": 150,
+              "name": "小幽",
+              "avatar_id": "50514011",
+              "frame_id": "400000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "e587ae2f17ea3d2d"
+        },
+        {
+          "players": [
+            {
+              "server_id": 396,
+              "name": "瓦尔帕莱索",
+              "avatar_id": "11504011",
+              "frame_id": "400740",
+              "result": "win"
+            },
+            {
+              "server_id": 134,
+              "name": "兜兜里有糖",
+              "avatar_id": "11504011",
+              "frame_id": "400740",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "e20cc86a284ada0b"
+        }
+      ]
+    },
+    {
+      "key": "semifinal",
+      "label": "半决赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 113,
+              "name": "不听话丶",
+              "avatar_id": "50510011",
+              "frame_id": "400000",
+              "result": "win"
+            },
+            {
+              "server_id": 494,
+              "name": "Oo翳风oO",
+              "avatar_id": "300750",
+              "frame_id": "400400",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "a630b0287089e174"
+        },
+        {
+          "players": [
+            {
+              "server_id": 150,
+              "name": "小幽",
+              "avatar_id": "50514011",
+              "frame_id": "400000",
+              "result": "win"
+            },
+            {
+              "server_id": 396,
+              "name": "瓦尔帕莱索",
+              "avatar_id": "11504011",
+              "frame_id": "400740",
+              "result": "loss"
+            }
+          ],
+          "lineup_id": "adf1ba9b4ecb3b06"
+        }
+      ]
+    },
+    {
+      "key": "final",
+      "label": "冠军赛",
+      "matches": [
+        {
+          "players": [
+            {
+              "server_id": 113,
+              "name": "不听话丶",
+              "avatar_id": "50510011",
+              "frame_id": "400000",
+              "result": "loss"
+            },
+            {
+              "server_id": 150,
+              "name": "小幽",
+              "avatar_id": "50514011",
+              "frame_id": "400000",
+              "result": "win"
+            }
+          ],
+          "lineup_id": "d30a878acada8bb6"
+        }
+      ]
+    }
+  ],
+  "bronze_match": {
+    "players": [
+      {
+        "server_id": 494,
+        "name": "Oo翳风oO",
+        "avatar_id": "300750",
+        "frame_id": "400400",
+        "result": "loss"
+      },
+      {
+        "server_id": 396,
+        "name": "瓦尔帕莱索",
+        "avatar_id": "11504011",
+        "frame_id": "400740",
+        "result": "win"
+      }
+    ],
+    "lineup_id": "3e915273fdbb9aed"
+  },
+  "channel": "xkstorebeta",
+  "season": "S17"
+}
