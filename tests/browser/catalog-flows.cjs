@@ -22,6 +22,20 @@ module.exports=async(page,baseURL)=>{
   await page.locator('#catalog-search').fill('灭烬·黑龙');
   ok(await page.locator('.catalog-card').count()===1 && (await page.locator('#catalog-detail').innerText()).includes('灭烬燃袭'),'黑龙角色和技能已收录');
   await page.waitForFunction(()=>[...document.querySelectorAll('#catalog-detail img')].some(image=>image.complete&&image.naturalWidth>0&&image.src.includes('hricon_315050110')));
+  await page.waitForFunction(() => {
+    const images = [...document.querySelectorAll('#catalog-detail .catalog-artwork img')];
+    return images.length === 5 && images.every(image => image.complete && image.naturalWidth > 0);
+  });
+  const dragonArtifact = page.getByRole('link', {name: '专属圣物 灭世龙枪'});
+  const dragonArtifactURL = await dragonArtifact.getAttribute('href');
+  const dragonArtifactPage = await page.context().newPage();
+  try {
+    await dragonArtifactPage.goto(new URL(dragonArtifactURL, baseURL).href);
+    await dragonArtifactPage.locator('#catalog-detail h3').getByText('灭世龙枪', {exact:true}).waitFor();
+    ok(true, '黑龙的五张素材载入，专属圣物直达灭世龙枪');
+  } finally {
+    await dragonArtifactPage.close();
+  }
   await page.locator('#catalog-search').fill('丰饶·芙蕾雅');
   ok(await page.locator('.catalog-card').count()===1,'新版芙蕾雅已收录');
   await page.waitForFunction(()=>[...document.querySelectorAll('#catalog-detail img')].some(image=>image.complete&&image.naturalWidth>0&&image.src.includes('hricon_115050110')));

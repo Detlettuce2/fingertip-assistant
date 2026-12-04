@@ -26,7 +26,8 @@ const ALLOWED_KEYS = {
   ]),
   content: new Set(["id", "count"]),
   catalogs: new Set(["updated_on", "heroes", "runes", "pets", "artifacts", "seals"]),
-  catalogEntry: new Set(["id", "name", "description", "asset_token", "asset_kind", "quality", "star_count", "faction", "career", "rank", "category", "tags", "skills", "progression", "notes", "growth", "star_traces"]),
+  catalogEntry: new Set(["id", "name", "description", "asset_token", "asset_kind", "quality", "star_count", "faction", "career", "rank", "category", "tags", "skills", "progression", "notes", "growth", "star_traces", "artwork", "related_artifact"]),
+  catalogArtwork: new Set(["label", "asset_token"]),
   catalogSkill: new Set(["name", "type", "description", "pets"]),
   catalogStage: new Set(["label", "description"]),
   heroGrowth: new Set(["initial_attributes","min_star","max_star","max_level"]),
@@ -210,11 +211,26 @@ test("catalogs contain only public display fields, plain text, and existing imag
         assertKeys(entry.growth,"heroGrowth",location+".growth");
         assert(Array.isArray(entry.star_traces));
         for(const trace of entry.star_traces)assertKeys(trace,"catalogStage",location+".star_traces");
+        if (entry.artwork !== undefined) {
+          assert(Array.isArray(entry.artwork));
+          for (const artwork of entry.artwork) {
+            assertKeys(artwork, "catalogArtwork", location + ".artwork");
+            assert.match(artwork.label, /^[\p{Script=Han}0-9]+$/u);
+            assert.match(artwork.asset_token, /^(?:hrcard|head|skill_icon)_\d+$/);
+            assert(fs.existsSync(path.join(ROOT, "assets/item-assets", artwork.asset_token + ".png")));
+          }
+        }
+        if (entry.related_artifact !== undefined) {
+          assert(data.artifacts.some(item => item.id === entry.related_artifact), `${location} has an unknown related artifact`);
+        }
+      } else {
+        assert.equal(entry.artwork, undefined);
+        assert.equal(entry.related_artifact, undefined);
       }
-      else if(kind === "artifacts") {
+      if(kind === "artifacts") {
         assertKeys(entry.growth,"artifactGrowth",location+".growth");
         for(const star of entry.growth.stars) assertKeys(star,"artifactStar",location+".growth.stars");
-      } else assert.equal(entry.growth,undefined);
+      } else if(kind !== "heroes") assert.equal(entry.growth,undefined);
       for (const stage of entry.progression) assertKeys(stage, "catalogStage", location + ".progression");
       const strings = [entry.name, entry.description, entry.faction, entry.career, entry.rank, entry.category,
         ...entry.tags, ...entry.notes, ...entry.skills.flatMap(skill => [skill.name,skill.type,skill.description,...(skill.pets||[])]), ...entry.progression.flatMap(stage => Object.values(stage)), ...(entry.star_traces||[]).flatMap(stage=>[stage.label,stage.description])];

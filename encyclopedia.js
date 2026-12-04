@@ -46,6 +46,14 @@
     return [C.QUALITY[entry.quality], entry.faction, entry.career, entry.rank, ...entry.tags]
       .filter(Boolean).map(value => `<span>${escape(value)}</span>`).join("");
   }
+  function artworkSection(entry) {
+    if (!entry.artwork?.length) return "";
+    const links = entry.artwork.map(({label, asset_token}) => {
+      const source = `assets/item-assets/${encodeURIComponent(asset_token)}.png`;
+      return `<a href="${source}" target="_blank" rel="noopener"><img src="${source}" alt="" width="80" height="80"><span>${escape(label)}</span></a>`;
+    });
+    return `<section><h4>角色素材</h4><div class="catalog-artwork">${links.join("")}</div></section>`;
+  }
   function populateFilters() {
     const state = view(), entries = data[tab];
     for (const [field, label] of [["faction", "阵营"], ["career", "定位"], ["category", "类型"], ["quality", "品质"]]) {
@@ -78,10 +86,13 @@
     const skillCard = skill => `<article class="catalog-skill${C.isRare(skill) ? " rare-skill" : ""}"><span>${escape(skill.type)}</span><h5>${escape(skill.name)}</h5><p>${escape(skill.description)}</p>${tab === "seals" ? `<small>适用：${escape(skill.pets?.length ? skill.pets.join("、") : "所有魔宠")}</small>` : ""}</article>`;
     const common = skills.filter(C.isCommon), exclusive = skills.filter(skill => !C.isCommon(skill));
     const skillSection = tab === "seals" ? `<section class="catalog-skills"><h4>兽印词条 · ${skills.length} 条</h4><div class="catalog-seal-columns"><section><h5 class="catalog-seal-column-title">通用词条 · ${common.length} 条</h5>${common.map(skillCard).join("") || '<p>当前筛选没有通用词条。</p>'}</section><section><h5 class="catalog-seal-column-title">${escape(view().filters.pet === "all" ? "专属词条" : view().filters.pet + "专属词条")} · ${exclusive.length} 条</h5>${exclusive.map(skillCard).join("") || '<p>当前筛选没有专属词条。</p>'}</section></div></section>` : skills.length ? `<section class="catalog-skills"><h4>技能与效果</h4>${skills.map(skillCard).join("")}</section>` : "";
+    const artifact = entry.related_artifact ? data.artifacts.find(item => item.id === entry.related_artifact) : null;
     $("detail").innerHTML = `<div class="catalog-detail-header">
       ${visual(entry, true)}<div><span class="eyebrow">${escape(C.TABS[tab].noun)}</span><h3>${escape(entry.name)}</h3>
       <div class="catalog-tags">${badges(entry)}</div><p class="catalog-id">物品编号 #${entry.id}</p></div></div>
       <p class="catalog-description">${escape(entry.description)}</p>
+      ${artifact ? `<a class="catalog-related-artifact" href="?view=encyclopedia&amp;catalog=artifacts&amp;entry=${artifact.id}">专属圣物 ${escape(artifact.name)}</a>` : ""}
+      ${artworkSection(entry)}
       ${entry.notes.length ? `<ul class="catalog-notes">${entry.notes.map(note => `<li>${escape(note)}</li>`).join("")}</ul>` : ""}
       ${skillSection}
       ${entry.progression.length ? `<section class="catalog-progression"><h4>成长效果</h4><label class="catalog-stage-label">选择成长阶段<select id="catalog-stage">${entry.progression.map((stage, index) => `<option value="${index}">${escape(stage.label)}</option>`).join("")}</select></label><p id="catalog-stage-description">${escape(entry.progression[0].description)}</p><details><summary>查看全部成长效果（${entry.progression.length} 项）</summary><dl>${entry.progression.map(stage => `<dt>${escape(stage.label)}</dt><dd>${escape(stage.description)}</dd>`).join("")}</dl></details></section>` : ""}

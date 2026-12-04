@@ -137,6 +137,10 @@ h2 { margin-bottom: 4px; font-size: 19px; }
 .catalog-tags span { padding: 3px 7px; font-size: 11px; line-height: 1.4; background: #e8f2f0; border-radius: 6px; color: var(--teal-dark); }
 .catalog-id { margin: 10px 0 0; color: var(--muted); font-size: 11px; }
 .catalog-description { margin: 16px 0; line-height: 1.8; white-space: pre-line; font-size: 14px; }
+.catalog-related-artifact { font-size: 13px; font-weight: 700; }
+.catalog-artwork { display: flex; flex-wrap: wrap; gap: 8px; }
+.catalog-artwork a { width: 94px; padding: 6px 4px; display: grid; justify-items: center; gap: 4px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: inherit; font-size: 11px; text-align: center; }
+.catalog-artwork img { display: block; object-fit: contain; image-rendering: pixelated; }
 .catalog-notes { padding-left: 18px; font-size: 12px; color: var(--muted); line-height: 1.8; }
 .catalog-detail h4 { margin: 22px 0 12px; font-size: 15px; }
 .catalog-skill { border: 1px solid #dce5ef; border-radius: 10px; padding: 12px; margin: 10px 0; background: #fff; }
